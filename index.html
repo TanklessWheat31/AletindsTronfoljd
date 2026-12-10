@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sveriges regenter – Kunskapstest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Sveriges regenter</h1>
+        <p class="subtitle">
+        </p>
+
+        <div class="score">
+            Poäng: <span id="score">0</span> /
+            <span id="total">0</span>
+        </div>
+
+        <div id="quiz"></div>
+
+        <div class="buttons">
+            <button id="correctBtn" onclick="correctAnswers()">
+                Rätta svar
+            </button>
+            <button id="resetBtn" onclick="resetQuiz()">
+                Börja om
+            </button>
+        </div>
+
+        <div id="result"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
